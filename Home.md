@@ -33,9 +33,14 @@ Usage : Node to register MIMIC API - Server URL.
 
 This node is used to set the URL of the MIMIC JSAPI Server you intend to 
 communicate with.
+
+![](https://github.com/gambitcomminc/node-red-contrib-mimic/blob/master/ServerURL_node.png)
+
 The syntax of the URL is "http://ip-address:port" .
 The Server URL text field has a default value "http://127.0.0.1:8080" that you 
 can modify as required.
+
+![](https://github.com/gambitcomminc/node-red-contrib-mimic/blob/master/ServerURL_Edit.png)
 
 2.2 mimic Node :- 
 Usage : Node to invoke MIMIC API - global management functions.
@@ -111,6 +116,8 @@ Note: When formatting array type values, use JSON rules for data types.
 i.e. 'array of string' is formatted as ['one','two','three'] and 'array of 
 number' is formatted as [1,2,3]
 
+![](https://github.com/gambitcomminc/node-red-contrib-mimic/blob/master/set_mibs.png)
+
 2.6.2 Function 'set_log' in 'mimic' node
 	  
 The set_log function in mimic node requires only one parameters:
@@ -125,5 +132,7 @@ msg.payload.logfile = "myLogName";
 OR
 
 msg.payload = {'logfile' : 'myLogName'};
+
+![](https://github.com/gambitcomminc/node-red-contrib-mimic/blob/master/set_log.png)
 
 See accompaning images for illustrations.
