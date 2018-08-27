@@ -1,6 +1,6 @@
 Welcome to the node-red-contrib-mimic wiki!
 
-1 INSTALL MIMIC MODULE
+## 1 INSTALL MIMIC MODULE
 
 To install mimic module run:
 
@@ -8,7 +8,7 @@ To install mimic module run:
 
 Note: Mimic module uses xmlhttprequest.
 
-2 HOW TO USE MIMIC MODULE
+## 2 HOW TO USE MIMIC MODULE
 
 After you have installed MIMIC module you will see a new category is added in 
 the node palette named as "MIMIC".
@@ -27,7 +27,7 @@ To use the node,
 
 Usage for individual node type is described below. 
 
-2.1 ServerURL Node
+### 2.1 ServerURL Node
 
 Usage : Node to register MIMIC API - Server URL.
 
@@ -42,19 +42,19 @@ can modify as required.
 
 ![](https://github.com/gambitcomminc/node-red-contrib-mimic/blob/master/ServerURL_Edit.png)
 
-2.2 mimic Node :- 
+### 2.2 mimic Node :- 
 Usage : Node to invoke MIMIC API - global management functions.
 See 2.5 for more details.
 
-2.3 agent Node :- 
+### 2.3 agent Node :- 
 Usage : Node to invoke MIMIC API - agent management functions.
 See 2.5 for more details.
 
-2.4 valuespace Node :- 
+### 2.4 valuespace Node :- 
 Usage : Node to invoke MIMIC API - agent value space management functions.
 See 2.5 for more details.
 
-2.5 The nodes "mimic", "agent" and "valuespace" share following properties.
+### 2.5 The nodes "mimic", "agent" and "valuespace" share following properties.
 
 This node edit dialog presents a list of functions as "Invoke" drop-down list. 
 
@@ -83,9 +83,9 @@ shown below:
 
 See examples below for better understanding.
 
-2.6 EXAMPLE
+## 2.6 EXAMPLE
 
-2.6.1 Function 'set_mibs' in 'agent' node
+### 2.6.1 Function 'set_mibs' in 'agent' node
 
 The set_mibs function in agent node requires two parameters:
 	'agentNo' of data-type 'number'
@@ -118,7 +118,7 @@ number' is formatted as [1,2,3]
 
 ![](https://github.com/gambitcomminc/node-red-contrib-mimic/blob/master/set_mibs.png)
 
-2.6.2 Function 'set_log' in 'mimic' node
+### 2.6.2 Function 'set_log' in 'mimic' node
 	  
 The set_log function in mimic node requires only one parameters:
 	'logfile' of data-type 'string'
