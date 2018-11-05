@@ -6,7 +6,11 @@ To install mimic module run:
 
   npm install node-red-contrib-mimic
 
-Note: Mimic module uses xmlhttprequest.
+**Note: Mimic module uses xmlhttprequest.**
+
+**Note: On Linux, make sure you download and extract 'node-red-contrib-mimic' on your local system.
+Then run the 'nmp install ...' command with the absolute path of the extracted
+'node-red-contrib-mimic'.**
 
 ## 2 HOW TO USE MIMIC MODULE
 
